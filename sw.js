@@ -1,5 +1,5 @@
-// Offline cache for the installed app. single.py replaces 749f643465 with a content hash, so each new build refreshes the cache.
-const C = 'salah-749f643465';
+// Offline cache for the installed app. single.py replaces e5b4209948 with a content hash, so each new build refreshes the cache.
+const C = 'salah-e5b4209948';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
